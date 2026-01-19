@@ -18,7 +18,7 @@ void CChambre::reserver()
 
 void CChambre::liberer()
 {
-    disponible = true;
+    disponible = true;    
 }
 
 bool CChambre::estDisponible() const
