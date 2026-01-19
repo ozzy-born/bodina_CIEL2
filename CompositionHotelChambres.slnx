@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="1-AvecPointeurs/1-AvecPointeurs.vcxproj" />
+  <Project Path="2-SansPointeurs/2-SansPointeurs.vcxproj" />
+  <Project Path="3-AvecVecteurs/3-AvecVecteurs.vcxproj" />
+</Solution>
